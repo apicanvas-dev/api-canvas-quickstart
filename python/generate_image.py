@@ -1,4 +1,4 @@
-"""Generate images via API Canvas (Midjourney / Seedream / GPT-Image)."""
+"""Generate images via API Canvas (auto-selects a healthy green image endpoint)."""
 
 import argparse
 from apicanvas_client import ApiCanvas
@@ -8,7 +8,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Generate AI image via API Canvas")
     p.add_argument("--prompt", required=True)
     p.add_argument("--model-id", default="")
-    p.add_argument("--keyword", default="seedream")
+    p.add_argument("--keyword", default="", help="Optional keyword filter when auto-picking model")
     p.add_argument("--ratio", default="16:9")
     p.add_argument("--size", default="2K")
     p.add_argument("--out", default="outputs")
