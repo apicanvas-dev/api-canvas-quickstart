@@ -1,4 +1,4 @@
-"""Generate music or SFX via API Canvas (Suno V6.1)."""
+"""Generate music or SFX via API Canvas (auto-selects a healthy green audio endpoint)."""
 
 import argparse
 from apicanvas_client import ApiCanvas
@@ -15,7 +15,7 @@ def main() -> None:
     args = p.parse_args()
 
     client = ApiCanvas()
-    model_id = args.model_id.strip() or client.pick_green_model("audio", "suno")["id"]
+    model_id = args.model_id.strip() or client.pick_green_model("audio", "")["id"]
     payload = {
         "modelId": model_id,
         "audioMode": args.mode,
