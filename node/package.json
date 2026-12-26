@@ -1,0 +1,10 @@
+{
+  "name": "api-canvas-quickstart",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "description": "Zero-dependency Node.js 18+ starter templates for API Canvas (https://apihuabu.cc/?lang=en)",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
