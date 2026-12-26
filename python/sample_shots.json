@@ -1,0 +1,17 @@
+[
+  {
+    "shotId": "E01_S01",
+    "kind": "image",
+    "prompt": "Wide establishing shot of a misty cyberpunk alley at dawn, wet cobblestones reflecting warm lantern light",
+    "ratio": "16:9",
+    "size": "2K"
+  },
+  {
+    "shotId": "E01_S02",
+    "kind": "video",
+    "prompt": "Slow cinematic tracking shot moving forward through falling rain, glowing reflections on asphalt",
+    "ratio": "16:9",
+    "size": "720P",
+    "duration": 5
+  }
+]
