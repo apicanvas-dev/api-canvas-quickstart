@@ -2,7 +2,7 @@
 
 [中文说明](./README_CN.md) | **English**
 
-Production-ready **Python** and **Node.js 18+** starter templates for **[API Canvas](https://apihuabu.cc/?lang=en)** — unified REST API for **Seedance 2.6 / 2.5**, **Kling 4.5**, **Wan 3.0**, **Midjourney v8.2 / Niji**, **Seedream 5.5**, **GPT-Image 2.6**, and **Suno V6.1** (500+ endpoints).
+Production-ready **Python** and **Node.js 18+** starter templates for **[API Canvas](https://apihuabu.cc/?lang=en)** — unified REST API for **text-to-video & image-to-video**, **2K/4K video upscaling**, **commercial & stylized image generation**, and **AI music & SFX** across **500+ multimodal generation endpoints**.
 
 ## Highlights
 - **Instant 0-Second Auto-Refund** on failed or rejected jobs
@@ -24,13 +24,13 @@ Production-ready **Python** and **Node.js 18+** starter templates for **[API Can
 ```bash
 pip install -r python/requirements.txt
 
-# Generate a single Seedance/Kling video (auto-picks a healthy green endpoint)
+# Generate a single text-to-video & image-to-video clip (auto-picks a healthy green endpoint)
 python python/generate_video.py --prompt "Slow cinematic dolly-in on a neon rain-soaked street" --duration 5 --size 720P
 
-# Generate an image (Midjourney / Seedream / GPT-Image)
+# Generate commercial & stylized images
 python python/generate_image.py --prompt "Editorial studio portrait, soft volumetric rim light" --ratio 16:9
 
-# Generate music / BGM (Suno V6.1)
+# Generate AI music & SFX / BGM
 python python/generate_music.py --prompt "Warm acoustic guitar and piano soundtrack" --instrumental
 
 # Run a batch storyboard JSON with concurrent submission + batch polling (POST /v1/tasks/query)
