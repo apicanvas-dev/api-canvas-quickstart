@@ -23,8 +23,7 @@ def main() -> None:
         model_id = shot.get("modelId")
         if not model_id:
             if kind not in default_models:
-                kw = "seedance" if kind == "video" else ("suno" if kind == "audio" else "seedream")
-                default_models[kind] = client.pick_green_model(kind, kw)["id"]
+                default_models[kind] = client.pick_green_model(kind, "")["id"]
             model_id = default_models[kind]
 
         endpoint = {
