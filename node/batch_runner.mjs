@@ -14,8 +14,7 @@ for (const shot of shots) {
   let modelId = shot.modelId;
   if (!modelId) {
     if (!defaultModels[kind]) {
-      const kw = kind === 'video' ? 'seedance' : kind === 'audio' ? 'suno' : 'seedream';
-      defaultModels[kind] = (await client.pickGreenModel(kind, kw)).id;
+      defaultModels[kind] = (await client.pickGreenModel(kind, '')).id;
     }
     modelId = defaultModels[kind];
   }
