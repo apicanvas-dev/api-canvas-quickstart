@@ -3,7 +3,7 @@ import { ApiCanvasNodeClient } from './apicanvas.mjs';
 const prompt = process.argv[2] || 'Slow cinematic dolly-in on a neon rain-soaked street, natural reflections';
 const client = new ApiCanvasNodeClient();
 
-const model = await client.pickGreenModel('video', 'seedance');
+const model = await client.pickGreenModel('video', '');
 const payload = {
   modelId: model.id,
   prompt,
