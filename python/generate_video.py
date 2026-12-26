@@ -1,4 +1,4 @@
-"""Generate a video via API Canvas (auto-selects a green Seedance/Kling endpoint)."""
+"""Generate a video via API Canvas (auto-selects a healthy green video endpoint)."""
 
 import argparse
 from apicanvas_client import ApiCanvas
@@ -8,7 +8,7 @@ def main() -> None:
     p = argparse.ArgumentParser(description="Generate AI video via API Canvas")
     p.add_argument("--prompt", required=True)
     p.add_argument("--model-id", default="", help="Optional exact modelId; auto-picks green model if omitted")
-    p.add_argument("--keyword", default="seedance", help="Keyword filter when auto-picking model")
+    p.add_argument("--keyword", default="", help="Optional keyword filter when auto-picking model")
     p.add_argument("--ratio", default="16:9")
     p.add_argument("--size", default="720P")
     p.add_argument("--duration", type=int, default=5)
